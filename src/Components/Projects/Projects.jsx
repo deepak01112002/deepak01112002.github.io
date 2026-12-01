@@ -1,66 +1,14 @@
 import React from "react";
 import "./Projects.css";
-import { FaReact } from "react-icons/fa";
-import { SiNodedotjs, SiExpress, SiMongodb, SiNextdotjs, SiPostgresql } from "react-icons/si";
-import ReactTooltip from "react-tooltip";
 
 const projects = [
-  {
-    title: 'Ghanshyam Murti Bhandar',
-    description: 'Scalable e-commerce backend handling orders, payments, inventory, logistics, and GST invoicing. Features secure JWT authentication, Razorpay payment integration, shipping automation via Delhivery and Shiprocket, and an admin dashboard built with Next.js.',
-    techStack: [SiNodedotjs, SiExpress, SiMongodb, SiNextdotjs],
-    liveUrl: '#',
-    isPrivate: true,
-  },
-  {
-    title: 'DecorERP',
-    description: 'Full-scale ERP system with double-entry accounting, multi-currency support, GST-compliant tax engine, BOM-based manufacturing workflows, Excel bulk imports, and real-time financial reports.',
-    techStack: [FaReact, SiNodedotjs, SiExpress, SiMongodb, SiPostgresql],
-    liveUrl: '#',
-    isPrivate: true,
-  },
-  {
-    title: 'Bill Management System',
-    description: 'Production-ready POS system with QR and barcode billing, GST logic, inventory tracking, returns and wastage handling, role-based access control, and analytics dashboards.',
-    techStack: [FaReact, SiNodedotjs, SiExpress, SiMongodb],
-    liveUrl: '#',
-    isPrivate: true,
-  },
+  { title: "Infield V2", label: "Workforce management", description: "Architected a backend for 10K+ users with 300+ REST APIs. Built attendance, claims, visit tracking and notification workflows, offline synchronization, Kafka services and migration pipelines.", stack: "NestJS · TypeScript · MongoDB · Redis · Kafka · Kubernetes · Debezium" },
+  { title: "Bill Management System", label: "Multi-client billing", description: "Designed and developed a billing platform with customer management, invoices, inventory, payments, reporting and role-based authentication. Owned development through deployment and support.", stack: "Node.js · NestJS · MongoDB · React · REST APIs" },
+  { title: "DecorERP", label: "Manufacturing and business management", description: "Developed accounting, inventory, GST and manufacturing workflows, with backend APIs and responsive interfaces tailored to business requirements.", stack: "Node.js · Express · React · Next.js · MongoDB" },
+  { title: "Education ERP", label: "Education management", description: "Developed ERP solutions for educational institutions covering attendance, fees, faculty-student mapping and academic workflows. Built reusable backend APIs and administrative automation modules.", stack: "Node.js · Express · React · PostgreSQL · MongoDB" },
+  { title: "Point of Sale Systems", label: "Retail operations", description: "Built POS systems for business clients with QR and barcode billing, inventory tracking, sales management and analytics.", stack: "Node.js · Express · React · MongoDB" }
 ];
 
-function Projects() {
-  return (
-    <div id="projects">
-      <h1>Projects</h1>
-      <div className="projects-grid">
-        {projects.map((project) => (
-          <div key={project.title} className="project-card" data-aos="flip-left">
-            <div className="project-card-header"></div>
-            <div className="project-card-body">
-              <h3 className="project-title">{project.title}</h3>
-              <p className="project-description">{project.description}</p>
-              <div className="project-tech-stack">
-                {project.techStack.map((Icon, i) => <Icon key={i} />)}
-              </div>
-              <div className="project-btns">
-                <a href={project.liveUrl} target="_blank" rel="noreferrer">
-                  <button>See this Live</button>
-                </a>
-                {project.isPrivate ? (
-                  <button disabled data-tip="Private Repository">View Code</button>
-                ) : (
-                  <a href={project.codeUrl} target="_blank" rel="noreferrer">
-                    <button>View Code</button>
-                  </a>
-                )}
-              </div>
-            </div>
-          </div>
-        ))}
-      </div>
-      <ReactTooltip />
-    </div>
-  );
+export default function Projects() {
+  return <section id="projects"><h1>Selected Projects</h1><div className="projects-grid">{projects.map(project => <article className="project-card" key={project.title}><div className="project-card-header" /><div className="project-card-body"><p className="project-label">{project.label}</p><h3 className="project-title">{project.title}</h3><p className="project-description">{project.description}</p><p className="project-stack">{project.stack}</p><p className="project-private">Professional project</p></div></article>)}</div></section>;
 }
-
-export default Projects;

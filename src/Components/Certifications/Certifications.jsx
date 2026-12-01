@@ -3,6 +3,8 @@ import "./Certifications.css";
 import { FaCertificate } from "react-icons/fa";
 
 const certifications = [
+  { title: 'Technology & Marketing Award (Q3 FY 2025–26)', issuer: 'FirstMeridian Global Services', icon: FaCertificate },
+  { title: 'Full Stack Web Development Certification', issuer: 'Masai School', icon: FaCertificate },
   {
     title: 'Prompt Engineering Certification',
     issuer: 'Masai School',

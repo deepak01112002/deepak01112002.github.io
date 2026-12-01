@@ -18,7 +18,7 @@
 
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 24px;
 }
 
@@ -31,12 +31,18 @@
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
 }
 
 .project-card:hover {
   border-color: rgba(64, 228, 143, 0.6);
   box-shadow: 0 0 20px rgba(64, 228, 143, 0.15);
+  transform: translateY(-5px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card { transition: none; }
+  .project-card:hover { transform: none; }
 }
 
 .project-card-header {
@@ -56,6 +62,9 @@
   font-size: 1.3rem;
   color: #40e48f;
 }
+.project-label { color: #bdbddd; font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; }
+.project-stack { color: #e0e5f5; font-size: .9rem; line-height: 1.6; }
+.project-private { margin-top: auto; color: #aeb8ce; font-size: .85rem; }
 
 .project-description {
   font-size: 0.95rem;

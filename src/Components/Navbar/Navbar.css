@@ -51,7 +51,7 @@ html{
   display: none;
 }
 
-@media (max-width: 700px) {
+@media (max-width: 960px) {
   .nav-head{
     display: none; 
   }
@@ -62,6 +62,8 @@ html{
     right: 30px;
     top: 10px;
     color: rgb(125, 125, 222); 
+    border: 0;
+    padding: 0;
   }
 
   .hameburger-open-icon-invisible{

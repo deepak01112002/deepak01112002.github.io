@@ -90,8 +90,8 @@ function Contact() {
               </a>
             </div>
             <div className="contact-info-item">
-              <a target="_blank" rel="noreferrer" href="mailto:deepak8574757609@gmail.com">
-                <SiGmail /> deepak8574757609@gmail.com
+              <a href="mailto:deepak.pandey.dev01@gmail.com">
+                <SiGmail /> deepak.pandey.dev01@gmail.com
               </a>
             </div>
             <div className="contact-github-linkedin">

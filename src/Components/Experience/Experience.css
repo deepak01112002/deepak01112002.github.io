@@ -25,6 +25,10 @@
   margin-bottom: 40px;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .timeline-entry[data-aos] { opacity: 1 !important; transform: none !important; transition: none !important; }
+}
+
 .timeline-dot {
   position: absolute;
   left: -49px;

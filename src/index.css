@@ -35,5 +35,9 @@ h1{
   color: aliceblue;
 }
 
+section, #about, #skills, #projects, #contact { scroll-margin-top: 90px; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; } }
+
 
 

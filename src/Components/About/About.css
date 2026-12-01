@@ -1,12 +1,11 @@
 #about {
-  height: auto;
   width: 90%;
-  padding: 20px;
+  padding: 100px 5%;
   margin: auto;
 }
 
 #about > h1 {
-  color: #ffffff;
+  color: #fff;
   font-size: 2.5rem;
   text-transform: uppercase;
   margin-bottom: 40px;
@@ -16,101 +15,30 @@
 }
 
 .about_me {
-  /* border: 1px solid #a4a136; */
-  width: 90%;
-  height: 80%;
-  margin: auto;
-  display: flex;
-  justify-content: space-evenly;
+  display: grid;
+  grid-template-columns: minmax(180px, 300px) minmax(0, 1fr);
   align-items: center;
-  font-weight: bold;
-  font-size: 18px;
-  text-align: justify;
-  line-height: 2rem;
-  padding: 10px;
-}
-
-.home-img-parent {
-  height: 400px;
-  margin: 10px;
-  width: 400px;
-  border-radius: 50%;
-  /* border: 5px solid #505248; */
-}
-
-.my_introduction {
-  background: rgba(255, 255, 255, 0.05);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(64, 228, 143, 0.2);
-  border-radius: 16px;
-  padding: 24px;
-  color: #bdbddd;
-  width: 50%;
-  transition: border-color 0.3s ease, box-shadow 0.3s ease;
-}
-
-.my_introduction:hover {
-  border-color: rgba(64, 228, 143, 0.6);
-  box-shadow: 0 0 20px rgba(64, 228, 143, 0.15);
-}
-
-#resume-link-2>button{
-  border-radius: 8px;
-  box-sizing: border-box;
-  padding: 8px;
-  padding-left: 7px;
-  padding-right: 7px;
-  text-decoration: none;
+  gap: clamp(2rem, 5vw, 5rem);
+  max-width: 1100px;
   margin: auto;
+  text-align: left;
 }
 
-#resume-link-2>button>a{
-  border-radius: 8px;
-  box-sizing: border-box;
-  padding: 8px;
-  padding-left: 7px;
-  padding-right: 7px;
-  text-decoration: none;
-  margin: auto;
-}
-
-#resume-link-2>button:hover{
-  background: #35d00e;
-}
-
-
-
-
+.home-img-parent { width: 100%; aspect-ratio: 1; }
+.home-img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; border: 2px solid rgba(64, 228, 143, .6); }
+.my_introduction { background: rgba(255, 255, 255, .05); border: 1px solid rgba(64, 228, 143, .2); border-radius: 16px; padding: clamp(1.5rem, 3vw, 2.5rem); color: #c9cce0; line-height: 1.75; }
+.my_introduction p + p { margin-top: 1rem; }
+.my_introduction strong { color: #40e48f; }
+.my_introduction .about-eyebrow { color: #40e48f; font-size: .85rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.my_introduction h2 { color: #fff; font-size: clamp(1.45rem, 2.5vw, 2rem); line-height: 1.25; margin: .6rem 0 1.2rem; }
+.about-interests { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-top: 1.5rem; }
+.about-interests span { border: 1px solid rgba(64, 228, 143, .25); border-radius: 999px; padding: .2rem .7rem; font-size: .85rem; }
+.about-interests span:first-child { border: 0; padding-left: 0; color: #40e48f; font-weight: 700; }
+.about-resume { display: inline-block; margin-top: 1.5rem; padding: .65rem 1rem; border: 1px solid #40e48f; border-radius: 8px; color: #40e48f; text-decoration: none; font-weight: 600; }
+.about-resume:hover { background: #40e48f; color: #23283e; }
 
 @media (max-width: 800px) {
-    .about_me {
-         /* border: 1px solid #a4a136; */
-        display: block;
-        font-weight: bold;
-        font-size: 16px;
-        line-height: 1.5rem;
-      }
-
-      .home-img-parent {
-        height: 220px;
-        margin: auto;
-        width: 220px;
-        /* border: 5px solid #505248; */
-      }
-
-      .my_introduction {
-        width: 100%;
-        padding: 16px;
-        margin: auto;
-      }
-
-      #resume-link-2>button{
-        display: block;
-         position: relative;
-         top: 4px;
-         margin: auto;
-      }
-      
+  #about { padding: 60px 4%; }
+  .about_me { grid-template-columns: 1fr; }
+  .home-img-parent { width: min(220px, 70%); margin: auto; }
 }
-

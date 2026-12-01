@@ -27,9 +27,15 @@
   margin-bottom: 16px;
 }
 
+.skills-category-description {
+  color: #c9cce0;
+  line-height: 1.6;
+  margin: -4px 0 18px;
+}
+
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
   gap: 16px;
   margin-bottom: 40px;
 }
@@ -62,7 +68,9 @@
 }
 
 .skills-card-name {
-  font-size: 0.75rem;
+  font-size: 0.9rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
   color: #bdbddd;
   text-align: center;
   margin: 0;
@@ -74,14 +82,14 @@
   }
 
   .skills-grid {
-    grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
     gap: 12px;
   }
 }
 
 @media (max-width: 480px) {
   .skills-grid {
-    grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(105px, 1fr));
     gap: 10px;
   }
 

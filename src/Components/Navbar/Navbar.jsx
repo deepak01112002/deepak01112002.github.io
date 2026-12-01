@@ -7,6 +7,7 @@ import { BsFillPersonLinesFill } from "react-icons/bs";
 import { FaTools, FaBriefcase, FaGraduationCap } from "react-icons/fa";
 import { AiTwotoneSetting } from "react-icons/ai";
 import { MdContacts } from "react-icons/md";
+import ResumeLink from "../ResumeLink";
 
 
 function Navbar() {
@@ -27,18 +28,18 @@ function Navbar() {
     <header>
       <div id="nav-menu" className={`navbar ${scrolled ? 'navbar-scrolled' : ''}`}>
         <div>
-          <a className="nav-head" href="#">
+          <a className="nav-head" href="#home">
             DEEPAK PANDEY
           </a>
         </div>
 
-        <a onClick={handleHamburgToggle} className="hameburger-open-icon">
+        <button type="button" onClick={handleHamburgToggle} className="hameburger-open-icon" aria-label="Toggle navigation" aria-expanded={menuOpen}>
           {menuOpen ? (
             <CgClose size="35px" />
           ) : (
             <FiMenu size="35px" />
           )}
-        </a>
+        </button>
         <div id="thirdCircle" className={menuOpen ? 'nav-all-opt' : 'hameburger-open-icon-invisible'}>
           <a
             onClick={() => setMenuOpen(false)}
@@ -89,19 +90,13 @@ function Navbar() {
           >
             <span><MdContacts /> Contact</span>
           </a>
-          <button>
-            <a
+            <ResumeLink
               onClick={() => setMenuOpen(false)}
               className="nav-link resume"
               id="resume-button-1"
-              href="https://drive.google.com/uc?export=download&id=1rSs0pXZTFF1BWm5N1O9ZyaRWNnK-vk22"
-              target="_blank"
-              rel="noreferrer"
-              download="Deepak_Pandey_Resume.pdf"
             >
               Resume
-            </a>
-          </button>
+            </ResumeLink>
         </div>
       </div>
     </header>
